@@ -25,7 +25,7 @@ export function pricingSection() {
 
   shell.appendChild(
     sectionHead(
-      '04',
+      '05',
       'Pricing',
       'All figures are in Robux. Tiers are a starting point, not a fixed menu.'
     )

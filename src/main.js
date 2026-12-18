@@ -7,6 +7,7 @@ import './styles/chrome.css';
 
 import { heroSection } from './sections/hero.js';
 import { provideSection } from './sections/provide.js';
+import { studioSection } from './sections/studio.js';
 import { wheelSection } from './sections/wheel-section.js';
 import { gamesSection } from './sections/games.js';
 import { pricingSection } from './sections/pricing.js';
@@ -17,14 +18,15 @@ import { mountScrollRail } from './lib/scroll-rail.js';
 
 /**
  * Scroll order is deliberate: a stranger needs to know who they are looking at
- * before being handed an interactive tool, so the wheel comes third rather
- * than opening the page.
+ * before being handed an interactive tool, so the wheel comes after the
+ * introductory sections rather than opening the page.
  */
 const app = document.getElementById('app');
 
 app.append(
   heroSection(),
   provideSection(),
+  studioSection(),
   wheelSection(),
   gamesSection(),
   pricingSection(),

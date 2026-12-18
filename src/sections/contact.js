@@ -20,7 +20,7 @@ export function contactSection() {
   const shell = document.createElement('div');
   shell.className = 'shell';
 
-  shell.appendChild(sectionHead('06', 'Get in touch'));
+  shell.appendChild(sectionHead('07', 'Get in touch'));
 
   const body = document.createElement('div');
   body.className = 'contact__body';

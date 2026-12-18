@@ -57,7 +57,7 @@ delete.
 |---|---|
 | `src/data/projects.js` | Every project, its features, and its GitHub link |
 | `src/data/categories.js` | Arc order, accent colour, node icon, arc description |
-| `src/data/site.js` | Wordmark, tagline, quick facts, availability, about, Discord, shipped games |
+| `src/data/site.js` | Wordmark, tagline, quick facts, availability, current studio, about, Discord, shipped games |
 | `src/data/pricing.js` | The three tiers and the footnote |
 
 **Availability** is one boolean: `site.availability.open` in `src/data/site.js`.

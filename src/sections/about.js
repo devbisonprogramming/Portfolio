@@ -13,7 +13,7 @@ export function aboutSection() {
   const shell = document.createElement('div');
   shell.className = 'shell';
 
-  shell.appendChild(sectionHead('05', 'About'));
+  shell.appendChild(sectionHead('06', 'About'));
 
   const body = document.createElement('div');
   body.className = 'about__body';

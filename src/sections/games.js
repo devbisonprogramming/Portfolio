@@ -10,7 +10,7 @@ export function gamesSection() {
   const shell = document.createElement('div');
   shell.className = 'shell';
 
-  shell.appendChild(sectionHead('03', 'Recent games'));
+  shell.appendChild(sectionHead('04', 'Recent games'));
 
   // One entry per game, spaced and divided by a hairline rather than boxed
   // into cards. Adding a third game to site.games needs no change here.

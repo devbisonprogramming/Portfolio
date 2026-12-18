@@ -10,7 +10,7 @@ export function wheelSection() {
   const shell = document.createElement('div');
   shell.className = 'shell';
 
-  shell.appendChild(sectionHead('02', 'My work', 'Browse some of my projects below.'));
+  shell.appendChild(sectionHead('03', 'My work', 'Browse some of my projects below.'));
 
   const mount = document.createElement('div');
   mount.className = 'wheel';
